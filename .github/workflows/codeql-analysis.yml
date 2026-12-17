@@ -21,7 +21,7 @@ permissions:
 jobs:
   analyze:
     name: Analyze
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       actions: read
       contents: read

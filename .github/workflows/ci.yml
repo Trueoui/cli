@@ -32,7 +32,7 @@ jobs:
   lint:
     name: Lint
     if: github.repository_owner == 'npm'
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     defaults:
       run:
         shell: bash
@@ -124,7 +124,7 @@ jobs:
   licenses:
     name: Check Licenses
     if: github.repository_owner == 'npm'
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     defaults:
       run:
         shell: bash
@@ -156,7 +156,7 @@ jobs:
     # are likely broken on Windows as well.	
     name: Smoke Tests
     if: github.repository_owner == 'npm'
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     defaults:
       run:
         shell: bash
@@ -205,7 +205,7 @@ jobs:
     # are likely broken on Windows as well.	
     name: Publish Dry-Run
     if: github.repository_owner == 'npm'
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     defaults:
       run:
         shell: bash

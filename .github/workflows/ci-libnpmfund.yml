@@ -24,7 +24,7 @@ jobs:
   lint:
     name: Lint
     if: github.repository_owner == 'npm'
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     defaults:
       run:
         shell: bash
